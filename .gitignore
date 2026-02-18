@@ -1,0 +1,17 @@
+node_modules/
+dist/
+release/
+.env
+*.db
+*.db-journal
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+CLAUDE.md
+.claude.json
+2026-*.txt
+
+# TypeScript build info
+*.tsbuildinfo
